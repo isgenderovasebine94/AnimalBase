@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "UDl5YDv0GU4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\AnimalsApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
+  ],
+  "logs": []
+}

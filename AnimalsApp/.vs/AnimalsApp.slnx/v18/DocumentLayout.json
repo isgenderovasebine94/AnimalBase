@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE2DAFA4-2C3D-E4C8-5EA8-6BFE749C62E4}|AnimalsApp\\AnimalsApp.csproj|c:\\users\\user\\desktop\\animalbase\\animalsapp\\animalsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE2DAFA4-2C3D-E4C8-5EA8-6BFE749C62E4}|AnimalsApp\\AnimalsApp.csproj|solutionrelative:animalsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE2DAFA4-2C3D-E4C8-5EA8-6BFE749C62E4}|AnimalsApp\\AnimalsApp.csproj|c:\\users\\user\\desktop\\animalbase\\animalsapp\\animalsapp\\models\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE2DAFA4-2C3D-E4C8-5EA8-6BFE749C62E4}|AnimalsApp\\AnimalsApp.csproj|solutionrelative:animalsapp\\models\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE2DAFA4-2C3D-E4C8-5EA8-6BFE749C62E4}|AnimalsApp\\AnimalsApp.csproj|c:\\users\\user\\desktop\\animalbase\\animalsapp\\animalsapp\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE2DAFA4-2C3D-E4C8-5EA8-6BFE749C62E4}|AnimalsApp\\AnimalsApp.csproj|solutionrelative:animalsapp\\models\\dog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE2DAFA4-2C3D-E4C8-5EA8-6BFE749C62E4}|AnimalsApp\\AnimalsApp.csproj|c:\\users\\user\\desktop\\animalbase\\animalsapp\\animalsapp\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE2DAFA4-2C3D-E4C8-5EA8-6BFE749C62E4}|AnimalsApp\\AnimalsApp.csproj|solutionrelative:animalsapp\\models\\animal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cat.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\Models\\Cat.cs",
+              "RelativeDocumentMoniker": "AnimalsApp\\Models\\Cat.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\Models\\Cat.cs",
+              "RelativeToolTip": "AnimalsApp\\Models\\Cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:24:08.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dog.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\Models\\Dog.cs",
+              "RelativeDocumentMoniker": "AnimalsApp\\Models\\Dog.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\Models\\Dog.cs",
+              "RelativeToolTip": "AnimalsApp\\Models\\Dog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:23:57.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Animal.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\Models\\Animal.cs",
+              "RelativeDocumentMoniker": "AnimalsApp\\Models\\Animal.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\Models\\Animal.cs",
+              "RelativeToolTip": "AnimalsApp\\Models\\Animal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:23:46.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\Program.cs",
+              "RelativeDocumentMoniker": "AnimalsApp\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\AnimalBase\\AnimalsApp\\AnimalsApp\\Program.cs",
+              "RelativeToolTip": "AnimalsApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T08:18:30.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

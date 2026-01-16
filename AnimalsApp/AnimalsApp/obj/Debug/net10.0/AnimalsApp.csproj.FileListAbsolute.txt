@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\bin\Debug\net10.0\AnimalsApp.exe
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\bin\Debug\net10.0\AnimalsApp.deps.json
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\bin\Debug\net10.0\AnimalsApp.runtimeconfig.json
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\bin\Debug\net10.0\AnimalsApp.dll
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\bin\Debug\net10.0\AnimalsApp.pdb
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\AnimalsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\AnimalsApp.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\AnimalsApp.AssemblyInfo.cs
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\AnimalsApp.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\AnimalsApp.dll
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\refint\AnimalsApp.dll
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\AnimalsApp.pdb
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\AnimalsApp.genruntimeconfig.cache
+C:\Users\User\Desktop\AnimalBase\AnimalsApp\AnimalsApp\obj\Debug\net10.0\ref\AnimalsApp.dll
